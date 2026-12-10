@@ -1,7 +1,9 @@
 {
   "messages": [
     {
-       "image": "https://saraagames.github.io/gotix/test.jpg"
+      "en": "Gotix 18 will update soon",
+      "hi": "गोटिक्स 18 जल्द ही अपडेट होगा",
+      "image": "https://saraagames.github.io/gotix/test.jpg"
     }
   ]
 }
