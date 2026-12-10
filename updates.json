@@ -1,7 +1,7 @@
 {
   "messages": [
     {
-      "en": "👋 Hello, {name}! What will you play today?",
+      "en": "👋 Testing, {name}! What will you play today?",
       "hi": "👋 {name}, आज कौन-सा खेल खेलेंगे?",
       "image": "https://saraagames.github.io/gotix/test.jpg"
     }
